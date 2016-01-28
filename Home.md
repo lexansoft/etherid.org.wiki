@@ -1,3 +1,3 @@
 Documentation
 
-IPFS Gateway
+[IPFS Gateway](ipfs_gateway)

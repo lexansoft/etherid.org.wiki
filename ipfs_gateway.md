@@ -2,7 +2,7 @@
 
 IPFS Gateway is a Javascript redirector into the IPFS local daemon (http://localhost:8080).
 
-the script reads the url string, extract the EtherID domain and ID, calls the local ethereum node and if the ID has a value, then it interpret it as multihash (sha256-256) value and redirect to the ipfs daemon.
+the script reads the url string, extract the EtherID domain and ID, calls the local ethereum node and if the ID has a value, then it interprets it as a multihash (sha256-256) value and redirect to the ipfs daemon.
 
 **In order to work the gateway needs an Ethereum node be installed and running as well as the IPFS daemon.**
 
